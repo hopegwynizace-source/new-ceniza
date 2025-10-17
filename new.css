@@ -1,0 +1,514 @@
+/* ==============================
+   Quality Education Website CSS
+   ============================== */
+
+/* 1. CSS Variables */
+:root {
+    --primary-color: #09103F;       /* Deep navy */
+    --secondary-color: #1e2a78;     /* Modern blue */
+    --accent-color: #807E7E;        /* Subtle gray */
+    --highlight-color: #f5f7ff;     /* Soft light background */
+    --cta-color: #f5c518;           /* Warm golden yellow */
+    --text-color: #2b2b2b;
+    --bg-color: #ffffff;
+}
+
+/* 2. Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==============================
+   HEADER
+   ============================== */
+.site-header {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-section img {
+    width: 45px;
+    height: 45px;
+}
+
+.logo-section h1 {
+    color: #fff;
+    font-size: 1.4rem;
+    transition: color 0.3s ease;
+}
+
+.logo-section h1:hover {
+    color: var(--cta-color);
+}
+
+/* Navigation */
+.primary-nav a {
+    color: #fff;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.primary-nav a:hover {
+    color: var(--cta-color);
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.search-btn:hover {
+    color: var(--cta-color);
+    transform: scale(1.1);
+}
+
+/* ==============================
+   HERO SECTION
+   ============================== */
+.hero {
+    background: linear-gradient(135deg, #0d1b64 0%, #09103F 100%);
+    color: #fff;
+    text-align: center;
+    padding: 130px 20px;
+}
+
+.hero h2 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;  /* Ensures space between paragraph and button */
+    color: #e6e6e6;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+
+.cta-button {
+    background: var(--cta-color);
+    color: var(--primary-color);
+    border: none;
+    padding: 15px 35px;  /* Increased padding for more space around text */
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin: 15px auto;  /* Centers the button and adds vertical space */
+    display: block;  /* Ensures block-level centering */
+}
+
+.cta-button:hover {
+    background: #fff;
+    color: var(--secondary-color);
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   SUB NAVIGATION
+   ============================== */
+.sub-nav {
+    background-color: var(--secondary-color);
+    text-align: center;
+    padding: 12px 0;
+}
+
+.sub-nav a {
+    color: #fff;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.sub-nav a:hover {
+    color: var(--cta-color);
+}
+
+/* ==============================
+   MAIN CONTENT
+   ============================== */
+.main-content {
+    width: 90%;
+    margin: 60px auto;
+    padding: 30px 20px;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    text-align: center;
+    margin-bottom: 80px;
+    background: var(--highlight-color);
+    padding: 50px 40px;
+    border-radius: 15px;
+}
+
+.about-section h2 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.about-section p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+/* Stats */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card i {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+/* Key Elements */
+.elements-section {
+    margin-top: 40px;
+    text-align: left;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.elements-list {
+    list-style: none;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.elements-list li {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    gap: 10px;
+}
+
+.elements-list i {
+    color: var(--secondary-color);
+}
+
+/* SDG SECTION */
+.sdg-section {
+    background: var(--highlight-color);
+    padding: 60px 40px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.sdg-section h2 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.sdg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    list-style: none;
+    margin-top: 30px;
+}
+
+.sdg-grid li {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.sdg-grid li:hover {
+    transform: scale(1.05);
+}
+
+/* IMPORTANCE / COURSES SECTION */
+.importance-section {
+    text-align: center;
+    margin-bottom: 60px;
+    background: var(--highlight-color);
+    padding: 50px 40px;
+    border-radius: 15px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.course-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.enroll-btn {
+    background: var(--cta-color);
+    color: var(--primary-color);
+    padding: 15px 35px;  /* Increased padding for more space around text */
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin: 15px auto;  /* Centers the button and adds vertical space */
+    display: block;  /* Ensures block-level centering */
+}
+
+.enroll-btn:hover {
+    background: #fff;
+    color: var(--secondary-color);
+}
+
+/* SUPPORT SECTION */
+.support-section {
+    text-align: center;
+    margin-bottom: 60px;
+    background: var(--highlight-color);
+    padding: 50px 40px;
+    border-radius: 15px;
+}
+
+.support-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.option-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.option-card:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    background: var(--highlight-color);
+    padding: 60px 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+.site-footer {
+    background: var(--primary-color);
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.site-footer a {
+    color: var(--cta-color);
+}
+
+.social-links a {
+    color: #fff;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--cta-color);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+    .primary-nav a {
+        margin: 0 10px;
+    }
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .primary-nav {
+        margin-top: 10px;
+    }
+}
+
+/* Final Button Styles for Consistency */
+.support-section .cta-button {
+    background: var(--cta-color);
+    color: var(--primary-color);
+    font-weight: 700;
+    padding: 15px 35px;  /* Increased padding for consistency */
+    border-radius: 25px;
+    text-decoration: none;
+    display: block;  /* Ensures proper alignment */
+    margin: 15px auto;  /* Adds space and centers */
+    transition: all 0.3s ease;
+}
+
+.support-section .cta-button:hover {
+    background: var(--primary-color);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   BALANCED: WIDER OUTSIDE + COMFORTABLE INSIDE
+   ============================== */
+
+.main-content {
+    width: 85%;
+    margin: 50px auto;
+    padding: 20px; /* comfortable inner space */
+}
+
+/* ABOUT SECTION */
+.about-section {
+    width: 80%;
+    margin: 50px auto;  /* more outside spacing */
+    padding: 40px 35px; /* softer inner padding */
+    border-radius: 18px;
+}
+
+/* ELEMENTS SECTION */
+.elements-section {
+    padding: 25px 30px;
+    margin-top: 30px;
+}
+
+/* SDG SECTION */
+.sdg-section {
+    width: 80%;
+    margin: 50px auto;
+    padding: 40px 35px;
+    border-radius: 18px;
+}
+
+/* IMPORTANCE SECTION */
+.importance-section {
+    width: 80%;
+    margin: 50px auto;
+    padding: 40px 35px;
+    border-radius: 18px;
+}
+
+/* SUPPORT SECTION */
+.support-section {
+    width: 80%;
+    margin: 50px auto;
+    padding: 40px 35px;
+    border-radius: 18px;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    width: 80%;
+    margin: 50px auto;
+    padding: 45px 35px;
+    border-radius: 18px;
+}
+
+/* CARD + GRID ADJUSTMENTS */
+.stat-card,
+.course-card,
+.option-card {
+    padding: 20px; /* not too tight inside */
+}
+
+.sdg-grid,
+.course-grid,
+.support-options {
+    gap: 18px; /* moderate gap between cards */
+}
+
+/* Text paragraphs remain easy to read */
+.about-section p,
+.importance-section p,
+.support-section p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
